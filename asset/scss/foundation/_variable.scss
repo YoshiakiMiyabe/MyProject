@@ -1,0 +1,64 @@
+// foundation/_variable.scss
+
+@use "sass:math";
+
+// ----------------------------------------
+// Colors
+// ----------------------------------------
+$color-primary: #007acc;
+$color-secondary: #ff6f61;
+$color-accent: #f3c623;
+$color-bg: #ffffff;
+$color-footer-bg: #121212;
+$color-nav-bg: #121212;
+$color-text: #333333;
+$color-border: #e0e0e0;
+$color-white: #ffffff;
+$color-black: #000000;
+
+// ----------------------------------------
+// Fonts
+// ----------------------------------------
+$font-family-base: "Noto Sans JP", sans-serif;
+$font-family-en: "Noto Sans", sans-serif;
+
+// ----------------------------------------
+// Font Sizes
+// ----------------------------------------
+
+// px to rem に利用するためpxは付けない。
+$font-size-xs: 12;
+$font-size-sm: 14;
+$font-size-md: 16; // base font-size
+$font-size-lg: 20;
+$font-size-xl: 24;
+$font-size-xxl: 36;
+
+// ベースフォントサイズ（1rem = 16pxを基準）
+$font-size-base: 16;
+
+// ----------------------------------------
+// View Port
+// ----------------------------------------
+
+// 画面幅 375px（SP）〜1600px（PC）を想定
+$viewport-min: 375;
+$viewport-max: 1600;
+
+// ----------------------------------------
+// Spacing (margin/paddingの基準)
+// ----------------------------------------
+$space-xs: 4;
+$space-sm: 8;
+$space-md: 16;
+$space-lg: 32;
+$space-xl: 64;
+
+// ----------------------------------------
+// Breakpoints
+// ----------------------------------------
+// メディアクエリに利用するためpxを入れる
+$breakpoint-sm: 480px; // SP
+$breakpoint-md: 768px; // タブレット
+$breakpoint-lg: 1024px; // PC
+$breakpoint-xl: 1200px; // デスクトップ大

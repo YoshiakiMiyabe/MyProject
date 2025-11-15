@@ -1,0 +1,106 @@
+// layout/_footer.scss
+
+@use "../foundation/foundation" as f;
+
+/* -------------------------------------------------- */
+/* フッター */
+/* -------------------------------------------------- */
+.l-footer {
+    background-color: f.$color-footer-bg;
+    color: f.$color-white;
+    padding-top: f.rem(73);
+    padding-bottom: f.rem(8);
+
+    &__container {
+        display: flex;
+        flex-direction: column;
+        padding: 0 f.rem(16);
+    }
+
+    &__title {
+        font-family: f.$font-family-en;
+        font-size: f.rem(f.$font-size-xl);
+        font-weight: bold;
+        text-align: center;
+        text-transform: uppercase;
+        @include f.mq-md {
+            font-size: f.rem(f.$font-size-xxl);
+        }
+    }
+
+    &__content {
+        display: flex;
+        flex-direction: column;
+        gap: f.rem(24);
+        margin-top: f.rem(16);
+        @include f.mq-md {
+            flex-direction: row;
+            gap: f.rem(40);
+        }
+    }
+
+    &__textarea {
+        display: flex;
+        flex-direction: column;
+        gap: f.rem(24);
+        @include f.mq-md {
+            width: 50%;
+        }
+    }
+
+    &__form {
+        display: flex;
+        flex-direction: column;
+        font-family: f.$font-family-en;
+        @include f.mq-md {
+            width: 50%;
+        }
+
+        & .l-footer__label {
+            text-transform: capitalize;
+        }
+
+        & .l-footer__label:not(:first-child) {
+            margin-top: f.rem(16);
+        }
+
+        & .l-footer__input,
+        & .l-footer__textarea {
+            width: 100%;
+            min-height: f.rem(16);
+            border: none;
+            font-family: f.$font-family-base;
+            font-size: inherit;
+            background-color: f.$color-white;
+            padding: f.rem(10);
+        }
+
+        & .l-footer__submit {
+            color: f.$color-white;
+            text-align: center;
+            text-transform: uppercase;
+            border: 1px solid f.$color-white;
+            background-color: f.$color-footer-bg;
+            margin-top: f.rem(16);
+            padding: f.rem(8) 0;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            @include f.mq-md {
+                width: f.rem(200);
+                margin-top: f.rem(20);
+            }
+
+            &:hover {
+                color: f.$color-text;
+                background-color: f.$color-white;
+            }
+        }
+    }
+
+    &__copyright {
+        display: block;
+        font-size: f.rem(f.$font-size-xs);
+        text-align: center;
+        margin-top: f.rem(86);
+    }
+}

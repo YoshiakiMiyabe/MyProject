@@ -1,0 +1,48 @@
+// page.scss/_top.scss
+
+@use "../foundation/foundation" as f;
+
+/* -------------------------------------------------- */
+/* Page Top */
+/* -------------------------------------------------- */
+/* ========== Pick Up Section ========== */
+.pick-up {
+    padding-top: f.rem(80);
+    @include f.mq-md {
+        padding-top: f.rem(100);
+    }
+    &__image {
+        width: f.rem(235);
+        @include f.mq-md {
+            width: f.rem(360);
+        }
+    }
+}
+
+/* ========== Feature Section ========== */
+.feature {
+    padding-top: f.rem(80);
+    padding-bottom: f.rem(90);
+    @include f.mq-md {
+        padding-top: f.rem(100);
+        padding-bottom: f.rem(60);
+    }
+    &__container {
+        display: grid;
+        grid-template-columns: 1fr;
+        row-gap: f.rem(26);
+        padding: 0 f.rem(16);
+        @include f.mq-md {
+            grid-template-columns: repeat(3, 1fr);
+            gap: f.rem(26);
+        }
+    }
+    &__item-category {
+        font-family: f.$font-family-en;
+        font-size: f.rem(12);
+    }
+    &__date {
+        font-size: f.rem(12);
+        text-align: right;
+    }
+}

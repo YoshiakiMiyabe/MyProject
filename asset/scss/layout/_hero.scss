@@ -1,0 +1,24 @@
+// layout/_hero.scss
+
+@use "../foundation/foundation" as f;
+
+/* -------------------------------------------------- */
+/* ヒーローセクション */
+/* -------------------------------------------------- */
+.l-hero {
+    width: 100%;
+    overflow: hidden;
+    // position: relative;
+    .bg-hero {
+        display: block;
+        width: 100%;
+        height: 100%;
+        max-height: f.rem(960);
+        object-fit: cover;
+        // position: absolute;
+        // top: 50%;
+        // left: 50%;
+        // transform: translate(-50%, -50%);
+        // z-index: -1;
+    }
+}

@@ -1,0 +1,23 @@
+// component/_card.scss
+
+@use "../foundation/foundation" as f;
+
+/* カードのスタイル */
+.c-card {
+    display: flex;
+    flex-direction: column;
+    background-color: f.$color-white;
+    box-shadow: 0 0 f.rem(8) rgba(0, 0, 0, 0.16);
+    overflow: hidden;
+    &__image {
+        width: 100%;
+        height: auto;
+        flex-shrink: 0;
+    }
+    &__content {
+        display: flex;
+        flex-direction: column;
+        gap: f.rem(16);
+        padding: f.rem(16);
+    }
+}

@@ -1,0 +1,24 @@
+// main.scss
+
+// ----------------------------------------
+// foundation (base・utility・変数・mixin)
+@use "foundation/foundation" as f;
+
+// ----------------------------------------
+// layout (サイト全体の骨組み)
+@use "layout/layout";
+@use "layout/header";
+@use "layout/hero";
+@use "layout/footer";
+
+// ----------------------------------------
+// component (再利用パーツ)
+@use "component/component";
+
+// ----------------------------------------
+// js (ｊｓ制御用)
+@use "js/js";
+
+// ----------------------------------------
+// page (各ページ固有スタイル)
+@use "page/index";

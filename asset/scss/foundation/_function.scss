@@ -1,0 +1,84 @@
+// foundation/_function.scss
+
+@use "variable" as v;
+@use "sass:math";
+@use "sass:color";
+
+// --------------------------------------------------
+// Sass Functions
+// 値を返すロジック専用ファイル
+// --------------------------------------------------
+
+// --------------------------------------------------
+// px → rem 変換
+// --------------------------------------------------
+@function rem($px, $base: v.$font-size-base) {
+    @return math.div($px, $base) * 1rem;
+}
+
+// --------------------------------------------------
+// リキッドレイアウト系
+// --------------------------------------------------
+
+// --------------------------------------------------
+// fluid-value
+// 画面幅に応じて値が滑らかに変化する（リキッド値）
+// $min: 最小値
+// $max: 最大値
+// $unit: 単位（rem または px）※デフォルト rem
+// 戻り値: clamp(min, 計算式vw, max)
+// --------------------------------------------------
+// 使用例:
+// font-size: fn.fluid-value(16, 20); // フォントサイズ rem
+// margin: fn.fluid-value(16, 32, px); // 余白 px
+// padding: fn.fluid-value(8, 16); // パディング rem
+// --------------------------------------------------
+@function fluid-value($min, $max, $unit: rem) {
+    // --------------------------------------------------
+    // 線形補間（Linear Interpolation）計算
+    // --------------------------------------------------
+    // slope（傾き）: 画面幅 1px あたり、値がどれだけ変化するか
+    // intercept（切片）: 画面幅 0px のときの値（初期値の補正）
+    // これにより、最小値($min)から最大値($max)まで、
+    // 指定したビューポート幅に応じて滑らかに変化する
+
+    // スロープ計算 slope = 画面幅に対するフォントサイズの変化量（1px画面あたり何pxフォントが増えるか）
+    $slope: math.div(($max - $min) * 100, (v.$viewport-max - v.$viewport-min));
+    // 切片計算 intercept = x = 0 のときのフォントサイズ（初期値の補正値）
+    $intercept: $min - math.div(($slope * v.$viewport-min), 100);
+
+    @if $unit == rem {
+        $min-rem: math.div($min, v.$font-size-base) * 1rem;
+        $max-rem: math.div($max, v.$font-size-base) * 1rem;
+        $intercept-rem: math.div($intercept, v.$font-size-base) * 1rem;
+
+        @return clamp($min-rem, $intercept-rem + #{$slope}vw, $max-rem);
+    } @else {
+        @return clamp(
+            #{$min}#{$unit},
+            #{$intercept}#{$unit} + #{$slope}vw,
+            #{$max}#{$unit}
+        );
+    }
+}
+
+// --------------------------------------------------
+// カラー調整系
+// --------------------------------------------------
+
+// ベースカラーに透過を加える関数
+// 例）fn.color-alpha(v.$color-black, 0.5) → rgba(0, 0, 0, 0.5)
+@function color-alpha($color, $alpha) {
+    @return color.change($color, $alpha: $alpha);
+}
+
+// 明度を上下させる関数
+// 例）fn.color-lighten(v.$color-primary, 10%) → 明るく
+//     fn.color-darken(v.$color-primary, 10%) → 暗く
+@function color-lighten($color, $amount) {
+    @return color.adjust($color, $lightness: $amount);
+}
+
+@function color-darken($color, $amount) {
+    @return color.adjust($color, $lightness: -$amount);
+}

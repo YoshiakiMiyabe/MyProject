@@ -1,0 +1,87 @@
+// layout/_header.scss
+
+@use "../foundation/foundation" as f;
+
+/* -------------------------------------------------- */
+/* ヘッダー / ハンバーガーボタン */
+/* -------------------------------------------------- */
+.l-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: f.rem(20) f.rem(16);
+    @include f.mq-md {
+        padding: f.rem(20) f.rem(40);
+    }
+    &.is-active {
+        background-color: f.$color-text;
+    }
+    &__logo {
+        width: f.rem(175);
+    }
+    &__nav {
+        display: block;
+        position: fixed;
+        top: 0;
+        left: f.rem(-300);
+        bottom: 0;
+        width: f.rem(300);
+        color: f.$color-white;
+        padding: f.rem(60) f.rem(25);
+        background-color: f.$color-nav-bg;
+        overflow-x: hidden;
+        overflow-y: auto;
+        -webkit-overflow-scrolling: touch;
+        transition: all 0.5s;
+        z-index: 20;
+        opacity: 0;
+        &.is-open {
+            left: 0;
+            opacity: 1;
+        }
+    }
+    &__nav-list {
+        border-top: 1px solid f.$color-white;
+    }
+    &__nav-item {
+        text-transform: uppercase;
+        padding: f.rem(20) 0;
+        border-bottom: 1px solid f.$color-white;
+    }
+    &__sns-list {
+        margin-top: f.rem(60);
+    }
+    &__sns-item {
+        padding: f.rem(5) 0;
+    }
+    &__hamburger {
+        position: relative;
+        width: f.rem(30);
+        height: f.rem(30);
+        z-index: 30;
+        cursor: pointer;
+        > span {
+            position: absolute;
+            left: 0;
+            width: 100%;
+            height: f.rem(2);
+            background-color: f.$color-text;
+            border-radius: f.rem(4);
+        }
+        &,
+        > span {
+            display: inline-block;
+            transition: all 0.5s;
+            box-sizing: border-box;
+        }
+        > span:nth-of-type(1) {
+            top: 0;
+        }
+        > span:nth-of-type(2) {
+            top: f.rem(14);
+        }
+        > span:nth-of-type(3) {
+            bottom: 0;
+        }
+    }
+}

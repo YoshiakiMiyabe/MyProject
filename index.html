@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Sneakers</title>
+    <meta name="description" content="Codejump/メディアサイト">
+    <meta name="format-detection" content="telephone=no">
+
+    <!-- ogp -->
+    <meta property="og:site_name" content="Sneakers">
+    <meta property="og:url" content="ページURL">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Sneakers">
+    <meta property="og:description" content="Codejump/メディアサイト">
+    <meta property="og:image" content="画像URL">
+    <meta property="og:locale" content="ja_JP">
+    <!-- <meta property="fb:app_id" content="AppID"> -->
+    <!-- Facebookインサイト用 -->
+    <meta name="twitter:card" content="summary_large_image">
+    <!-- <meta name="twitter:site" content="@twitter-account"> -->
+    <!-- Twitterインサイト用 -->
+    <meta name="twitter:description" content="ページの説明">
+    <meta name="twitter:image:src" content="画像URL">
+    <!-- Twitter用 -->
+
+    <!-- favicon -->
+    <link rel="icon" href="/asset/img/favicon.ico">
+
+    <!-- CSSリセット -->
+    <link rel="stylesheet" href="https://unpkg.com/ress/dist/ress.min.css">
+
+    <!-- SlickのCSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css" />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="./asset/css/main.css">
+
+    <!-- js -->
+    <!-- jQuery -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js" defer="defer"></script>
+    <!-- slick -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.js" defer="defer"></script>
+    <script src="./asset/js/main.js" defer="defer"></script>
+    <!-- 末尾にdeferを入れて最後に読み込みをさせる -->
+</head>
+
+<body>
+    <header id="header" class="l-header">
+        <h1 class="l-header__logo">
+            <a href="#">
+                <img src="./asset/img/logo.svg" width="175" height="40" alt="Sneakers" decoding="async">
+            </a>
+        </h1>
+        <nav class="l-header__nav">
+            <ul class="l-header__nav-list">
+                <li class="l-header__nav-item">
+                    <a href="#pick-up" class="header">pick up</a>
+                </li>
+                <li class="l-header__nav-item">
+                    <a href="#feature" class="header">feature</a>
+                </li>
+                <li class="l-header__nav-item">
+                    <a href="#contact" class="header">contact</a>
+                </li>
+            </ul>
+
+            <ul class="l-header__sns-list">
+                <li class="l-header__sns-item">
+                    <a href="#" class="header">Twitter</a>
+                </li>
+                <li class="l-header__sns-item">
+                    <a href="#" class="header">facebook</a>
+                </li>
+                <li class="l-header__sns-item">
+                    <a href="#" class="header">instagram</a>
+                </li>
+            </ul>
+        </nav>
+        <button class="l-header__hamburger js-hamburger" aria-label="menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <main class="l-main">
+
+        <div class="l-hero">
+            <video class="bg-hero" src="./asset/img/video.mp4" autoplay muted loop playsinline></video>
+        </div>
+
+        <section id="pick-up" class="pick-up">
+            <div class="pick-up__header c-section-header">
+                <h2 class="pick-up__title c-section__title">pick up</h2>
+            </div>
+            <div class="pick-up__slider">
+                <div class="slick">
+                    <div class="pick-up__image"><img src="./asset/img/pickup1.jpg" width="360" height="240" alt=""
+                            decoding="async"></div>
+                    <div class="pick-up__image"><img src="./asset/img/pickup2.jpg" width="360" height="240" alt=""
+                            decoding="async"></div>
+                    <div class="pick-up__image"><img src="./asset/img/pickup3.jpg" width="360" height="240" alt=""
+                            decoding="async"></div>
+                    <div class="pick-up__image"><img src="./asset/img/pickup4.jpg" width="360" height="240" alt=""
+                            decoding="async"></div>
+                    <div class="pick-up__image"><img src="./asset/img/pickup5.jpg" width="360" height="240" alt=""
+                            decoding="async"></div>
+                    <div class="pick-up__image"><img src="./asset/img/pickup6.jpg" width="360" height="240" alt=""
+                            decoding="async"></div>
+                    <div class="pick-up__image"><img src="./asset/img/pickup7.jpg" width="360" height="240" alt=""
+                            decoding="async"></div>
+                    <div class="pick-up__image"><img src="./asset/img/pickup8.jpg" width="360" height="240" alt=""
+                            decoding="async"></div>
+                    <div class="pick-up__image"><img src="./asset/img/pickup9.jpg" width="360" height="240" alt=""
+                            decoding="async"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="feature" class="feature">
+            <div class="feature__header c-section-header">
+                <h2 class="feature__title c-section__title">feature</h2>
+            </div>
+
+            <div class="feature__container l-container">
+                <div class="feature__item c-card">
+                    <div class="feature__image c-card__image">
+                        <img src="./asset/img/feature1.jpg" width="385" height="257" alt="" decoding="async">
+                    </div>
+                    <div class="feature__content c-card__content">
+                        <p class="feature__item-category c-card__category">category</p>
+                        <p class="feature__item-text c-card__text">テキストテキストテキストテキストテキストテ<span class="u-line-break">
+                            </span>キストテキストテキスト</p>
+                        <p class="feature__date c-card__date">XXXX.XX.XX</p>
+                    </div>
+                </div>
+                <div class="feature__item c-card">
+                    <div class="feature__image c-card__image">
+                        <img src="./asset/img/feature2.jpg" width="385" height="257" alt="" decoding="async">
+                    </div>
+                    <div class="feature__content c-card__content">
+                        <p class="feature__item-category c-card__category">category</p>
+                        <p class="feature__item-text c-card__text">テキストテキストテキストテキストテキストテ<span class="u-line-break">
+                            </span>キストテキストテキスト</p>
+                        <p class="feature__date c-card__date">XXXX.XX.XX</p>
+                    </div>
+                </div>
+                <div class="feature__item c-card">
+                    <div class="feature__image c-card__image">
+                        <img src="./asset/img/feature3.jpg" width="385" height="257" alt="" decoding="async">
+                    </div>
+                    <div class="feature__content c-card__content">
+                        <p class="feature__item-category c-card__category">category</p>
+                        <p class="feature__item-text c-card__text">テキストテキストテキストテキストテキストテ<span class="u-line-break">
+                            </span>キストテキストテキスト</p>
+                        <p class="feature__date c-card__date">XXXX.XX.XX</p>
+                    </div>
+                </div>
+                <div class="feature__item c-card">
+                    <div class="feature__image c-card__image">
+                        <img src="./asset/img/feature4.jpg" width="385" height="257" alt="" decoding="async">
+                    </div>
+                    <div class="feature__content c-card__content">
+                        <p class="feature__item-category c-card__category">category</p>
+                        <p class="feature__item-text c-card__text">テキストテキストテキストテキストテキストテ<span class="u-line-break">
+                            </span>キストテキストテキスト</p>
+                        <p class="feature__date c-card__date">XXXX.XX.XX</p>
+                    </div>
+                </div>
+                <div class="feature__item c-card">
+                    <div class="feature__image c-card__image">
+                        <img src="./asset/img/feature5.jpg" width="385" height="257" alt="" decoding="async">
+                    </div>
+                    <div class="feature__content c-card__content">
+                        <p class="feature__item-category c-card__category">category</p>
+                        <p class="feature__item-text c-card__text">テキストテキストテキストテキストテキストテ<span class="u-line-break">
+                            </span>キストテキストテキスト</p>
+                        <p class="feature__date c-card__date">XXXX.XX.XX</p>
+                    </div>
+                </div>
+                <div class="feature__item c-card">
+                    <div class="feature__image c-card__image">
+                        <img src="./asset/img/feature6.jpg" width="385" height="257" alt="" decoding="async">
+                    </div>
+                    <div class="feature__content c-card__content">
+                        <p class="feature__item-category c-card__category">category</p>
+                        <p class="feature__item-text c-card__text">テキストテキストテキストテキストテキストテ<span class="u-line-break">
+                            </span>キストテキストテキスト</p>
+                        <p class="feature__date c-card__date">XXXX.XX.XX</p>
+                    </div>
+                </div>
+                <div class="feature__item c-card">
+                    <div class="feature__image c-card__image">
+                        <img src="./asset/img/feature7.jpg" width="385" height="257" alt="" decoding="async">
+                    </div>
+                    <div class="feature__content c-card__content">
+                        <p class="feature__item-category c-card__category">category</p>
+                        <p class="feature__item-text c-card__text">テキストテキストテキストテキストテキストテ<span class="u-line-break">
+                            </span>キストテキストテキスト</p>
+                        <p class="feature__date c-card__date">XXXX.XX.XX</p>
+                    </div>
+                </div>
+                <div class="feature__item c-card">
+                    <div class="feature__image c-card__image">
+                        <img src="./asset/img/feature8.jpg" width="385" height="257" alt="" decoding="async">
+                    </div>
+                    <div class="feature__content c-card__content">
+                        <p class="feature__item-category c-card__category">category</p>
+                        <p class="feature__item-text c-card__text">テキストテキストテキストテキストテキストテ<span class="u-line-break">
+                            </span>キストテキストテキスト</p>
+                        <p class="feature__date c-card__date">XXXX.XX.XX</p>
+                    </div>
+                </div>
+                <div class="feature__item c-card">
+                    <div class="feature__image c-card__image">
+                        <img src="./asset/img/feature9.jpg" width="385" height="257" alt="" decoding="async">
+                    </div>
+                    <div class="feature__content c-card__content">
+                        <p class="feature__item-category c-card__category">category</p>
+                        <p class="feature__item-text c-card__text">テキストテキストテキストテキストテキストテ<span class="u-line-break">
+                            </span>キストテキストテキスト</p>
+                        <p class="feature__date c-card__date">XXXX.XX.XX</p>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer id="footer" class="l-footer">
+        <div id="contact" class="l-footer__container l-container">
+            <div class="l-footer__header">
+                <p class="l-footer__title">contact</p>
+            </div>
+            <div class="l-footer__content">
+                <div class="l-footer__textarea">
+                    <p class="l-footer__lead">テキストテキストテキスト</p>
+                    <p class="l-footer__text">
+                        テキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキスト
+                    </p>
+                    <p class="l-footer__description">
+                        テキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキスト
+                    </p>
+                </div>
+                <!-- Contact Form -->
+                <form class="l-footer__form">
+                    <label class="l-footer__label" for="name">name:</label>
+                    <input class="l-footer__input" type="text" id="name" name="name" required>
+
+                    <label class="l-footer__label" for="email">mail:</label>
+                    <input class="l-footer__input" type="email" id="email" name="email" required>
+
+                    <label class="l-footer__label" for="message">message:</label>
+                    <textarea class="l-footer__textarea" id="message" name="message" rows="2" required></textarea>
+
+                    <button class="l-footer__submit" type="submit">send</button>
+                </form>
+            </div>
+            <small class="l-footer__copyright">&copy;Sneakers</small>
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,16 @@
+// layout/_layout.scss
+
+@use "../foundation/foundation" as f;
+
+/* -------------------------------------------------- */
+/* Base Layout */
+/* -------------------------------------------------- */
+.l-container {
+    @include f.container(f.$viewport-max);
+}
+
+.l-inner {
+    width: 95%;
+    max-width: f.$viewport-max + px;
+    margin-inline: auto;
+}

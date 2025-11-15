@@ -1,0 +1,19 @@
+// js/_slick.scss
+
+@use "../foundation/foundation" as f;
+
+/* -------------------------------------------------- */
+/* JS Slick */
+/* -------------------------------------------------- */
+.slick-slide {
+    width: f.rem(235);
+    margin: 0 f.rem(10);
+    @include f.mq-md {
+        width: f.rem(360);
+        margin: 0 f.rem(30);
+    }
+}
+
+.slick-track {
+    display: flex !important;
+}

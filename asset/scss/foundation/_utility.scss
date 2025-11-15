@@ -1,0 +1,40 @@
+// foundation/_utility.scss
+
+@use "variable" as v;
+@use "mixin" as m;
+
+/* -------------------------------------------------- */
+/* Utilities */
+/* -------------------------------------------------- */
+
+.u-line-break {
+    display: block;
+}
+
+.u-line-break-sp {
+    display: block;
+    @include m.mq-md {
+        display: inline;
+    }
+}
+
+.u-line-break-pc {
+    display: inline;
+    @include m.mq-md {
+        display: block;
+    }
+}
+
+.u-show-sp {
+    display: block;
+    @include m.mq-md {
+        display: none;
+    }
+}
+
+.u-show-pc {
+    display: none;
+    @include m.mq-md {
+        display: block;
+    }
+}

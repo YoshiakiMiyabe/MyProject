@@ -1,0 +1,24 @@
+// component/_button.scss
+
+@use "../foundation/foundation" as f;
+@use "sass:color";
+
+/* ボタンのスタイル */
+.c-button {
+    display: inline-block;
+    color: f.$color-white;
+    text-align: center;
+    border-radius: 100vh;
+    background-color: f.$color-primary;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    padding: f.rem(8) f.rem(16);
+
+    @include f.mq-md {
+        padding: f.rem(12) f.rem(24);
+    }
+
+    &:hover {
+        background-color: f.color-darken(f.$color-primary, 10%);
+    }
+}
