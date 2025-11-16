@@ -492,6 +492,25 @@ p {
 }
 
 /* -------------------------------------------------- */
+/* JS フェードイン */
+/* -------------------------------------------------- */
+/* カード型のフェードイン */
+.c-card.js-scroll-trigger {
+	opacity: 0;
+	-webkit-transform: translateY(3.125rem);
+	        transform: translateY(3.125rem);
+	-webkit-transition: opacity 0.6s ease-out, -webkit-transform 0.6s ease-out;
+	transition: opacity 0.6s ease-out, -webkit-transform 0.6s ease-out;
+	transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+	transition: opacity 0.6s ease-out, transform 0.6s ease-out, -webkit-transform 0.6s ease-out;
+}
+.c-card.is-animated {
+	opacity: 1;
+	-webkit-transform: translateY(0);
+	        transform: translateY(0);
+}
+
+/* -------------------------------------------------- */
 /* Page Top */
 /* -------------------------------------------------- */
 /* ========== Pick Up Section ========== */

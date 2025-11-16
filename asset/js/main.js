@@ -96,3 +96,45 @@ $(".slick").slick({
     //cssEase: "linear"; // イージングを指定（ease, ease-in, linear）
     //rtl: true; // 逆方向
 });
+
+// ---------- ここまで スライダー スリック ----------
+
+// ---------- アニメーション ----------
+$(function () {
+    const $targets = $(".js-scroll-trigger");
+
+    if (!$targets.length) return;
+
+    function scrollAnimation() {
+        const scroll = $(window).scrollTop();
+        const windowHeight = $(window).height();
+
+        $targets.each(function () {
+            const $el = $(this);
+            if ($el.hasClass("is-animated")) return;
+
+            const position = $el.offset().top;
+
+            if (scroll > position - windowHeight * 0.7) {
+                $el.addClass("is-animated");
+            }
+        });
+    }
+
+    // スクロール時にチェック（requestAnimationFrameでスロットリング）
+    let ticking = false;
+    $(window).on("scroll", function () {
+        if (!ticking) {
+            window.requestAnimationFrame(function () {
+                scrollAnimation();
+                ticking = false;
+            });
+            ticking = true;
+        }
+    });
+
+    // 初回チェック（ロード時にすでに見えている要素）
+    scrollAnimation();
+});
+
+// ---------- ここまで アニメーション ----------

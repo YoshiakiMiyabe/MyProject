@@ -1,0 +1,20 @@
+// js/_fade-in.scss
+
+@use "../foundation/foundation" as f;
+
+/* -------------------------------------------------- */
+/* JS フェードイン */
+/* -------------------------------------------------- */
+
+/* カード型のフェードイン */
+.c-card {
+    &.js-scroll-trigger {
+        opacity: 0;
+        transform: translateY(f.rem(50));
+        transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+    }
+    &.is-animated {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
